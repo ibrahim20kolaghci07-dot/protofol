@@ -1,0 +1,8 @@
+{
+  "name": "Ibrahim kolaghci Portfolio",
+  "description": "Professional video editing portfolio for Ibrahim kolaghci, featuring real estate, motion graphics, and advertising categories with an integrated AI creative assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
